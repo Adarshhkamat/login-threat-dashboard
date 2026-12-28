@@ -3,7 +3,7 @@
 Finds suspicious login activity using Python, PostgreSQL and SQL.
 **All data is synthetic**, with attacks planted on purpose.
 
-![Dashboard](outputs/dashboard.png)
+![Dashboard](Outputs/dashboard.png)
 
 ## What it does
 1. Generates login records with duplicates, blank cities and mixed-case statuses
