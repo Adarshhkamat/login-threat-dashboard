@@ -13,7 +13,7 @@ Finds suspicious login activity using Python, PostgreSQL and SQL.
 5. Draws a dashboard with Matplotlib
 
 ## Results
-All three planted attacks were detected. See [the incident report](docs/report.md).
+All three planted attacks were detected. See [the incident report](Docs/report.md).
 
 ## Run it
     pip install -r requirements.txt
